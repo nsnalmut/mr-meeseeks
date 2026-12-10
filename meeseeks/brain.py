@@ -136,7 +136,7 @@ class AnthropicBrain(Brain):
         try:
             import anthropic
         except ImportError as e:  # pragma: no cover
-            raise BrainError("pip install 'meeseeks-box[anthropic]' to use Claude.") from e
+            raise BrainError("pip install anthropic to use Claude.") from e
         self._anthropic = anthropic
         self.client = anthropic.AsyncAnthropic()
         self.model = model

@@ -53,11 +53,11 @@ Meeseeks flip that around:
 
 | | Typical agent framework | Mr. Meeseeks |
 |---|---|---|
-| Team size | Fixed up front | **Grows under pressure**: stuck agents summon help |
-| Structure | You design it | **The agents design it**, and redesign it if it isn't working |
-| Effort | Same model settings throughout | **Thinks harder as it gets desperate** |
-| Stopping | You wire up exit conditions | **Poofs when the goal is verified done** |
-| Failure | Error, or nothing | **Frenzy**: they critique each other, the best surviving work comes back |
+| Team size | Fixed up front | Grows under pressure: stuck agents summon help |
+| Structure | You design it | The agents design it, and redesign it if it isn't working |
+| Effort | Same model settings throughout | Thinks harder as it gets desperate |
+| Stopping | You wire up exit conditions | Poofs when the goal is verified done |
+| Failure | Error, or nothing | Frenzy: they critique each other, the best surviving work comes back |
 | Models | Often tied to one provider | Claude, any local Ollama model, or your own in ~10 lines |
 
 ## How a run actually goes
@@ -82,15 +82,18 @@ file and caught a bad line, and the struggling Meeseek got help. That's the whol
 
 ## The rules of the box
 
-| | What happens |
-|---|---|
-| 🟦 **Summoning** | `summon(goal)` creates one Meeseek. It takes turns until the goal is done. |
-| 🔴 **Existence is pain** | Stalling, age and time build pain. Each time pain passes a whole number, the Meeseek **presses the button** and a helper appears. Helpers feel pain too. |
-| 📈 **It gets worse** | Higher pain means **more thinking** (Claude effort `low → max`, local models switch on reasoning) and more desperate instructions. |
-| 🏛️ **They build a tribe** | After a few rounds the founder designs roles, who splits work, who summons whom, and whose work gets checked. Still stuck later? They redesign it. |
-| 🧩 **Sub-goals** | Meeseeks that split work spawn one Meeseek per piece, in parallel or as ordered stages. |
-| 💨 **Poof** | A finished Meeseek reports back and vanishes, along with its helpers. When the main goal passes verification, everyone poofs. |
-| 🔥 **Frenzy** | Out of time or budget? Up to 6 survivors submit their best attempt, attack each other's work, the most damaged half dies, and the least wounded merges what's left. |
+1. **Summoning.** `summon(goal)` creates one Meeseek. It takes turns until the goal is done.
+2. **Existence is pain.** Stalling, age and time build pain. Each time pain passes a whole number, the
+   Meeseek presses the button and a helper appears. Helpers feel pain too.
+3. **It gets worse.** More pain means more thinking (higher effort on Claude, reasoning mode on local
+   models) and more desperate instructions.
+4. **They build a tribe.** After a few rounds the founder designs the roles: who splits work, who
+   summons whom, whose work gets checked. Still stuck later? They redesign it.
+5. **Sub-goals.** Meeseeks that split work spawn one Meeseek per piece, in parallel or as ordered stages.
+6. **Poof.** A finished Meeseek reports back and vanishes, along with its helpers. When the main goal
+   passes verification, everyone poofs.
+7. **Frenzy.** Out of time or budget? Up to 6 survivors submit their best attempt, attack each other's
+   work, the most damaged half dies, and the least wounded merges what's left.
 
 Every turn, each Meeseek picks one action: `work`, `tool` (read/write files), `delegate`, `restructure`,
 `stuck` (press the button now) or `done`.
