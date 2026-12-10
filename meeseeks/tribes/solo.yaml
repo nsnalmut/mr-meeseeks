@@ -1,0 +1,9 @@
+name: solo
+description: One Meeseek. If it struggles, it presses the button and clones of itself pile in to help.
+root: meeseek
+roles:
+  meeseek:
+    prompt: Do the whole goal yourself. Use the tools to produce real files when the goal calls for it.
+    summons: meeseek
+pressure: {stall_limit: 2, rounds_per_press: 5}
+limits: {max_population: 5, max_rounds: 30}

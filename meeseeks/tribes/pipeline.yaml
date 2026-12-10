@@ -1,0 +1,24 @@
+name: pipeline
+description: An assembly line. The planner splits the goal into ordered stages; each stage starts when the previous one poofs.
+root: planner
+roles:
+  planner:
+    prompt: >-
+      Split the goal into 2-5 ORDERED stages (e.g. research -> build -> review) and delegate them in order,
+      giving each the best role. Stages run one after another; each sees the previous result.
+      When the last stage reports back, deliver the final result and say done.
+    can_delegate: true
+    delegate_mode: sequential
+    summons: builder
+  researcher:
+    prompt: Gather the facts, constraints and options the next stages need. Be concise and specific.
+    summons: researcher
+  builder:
+    prompt: Build the actual deliverable from the previous stage's result. Write files with the tools.
+    summons: builder
+  reviewer:
+    prompt: Check the previous stage's work against the overall mission, fix what is wrong, and report the final state.
+    summons: reviewer
+    verify: true
+pressure: {stall_limit: 3, rounds_per_press: 6}
+limits: {max_population: 8, max_depth: 1, max_rounds: 40}

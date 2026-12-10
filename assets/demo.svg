@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="642" viewBox="0 0 900 642" role="img" aria-label="Animated terminal: Meeseeks are summoned, press the button, organise a tribe, then turn on each other in a frenzy">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre;opacity:0}@keyframes a0{0%,0.00%{opacity:0}0.50%,96%{opacity:1}100%{opacity:0}}.l0{animation:a0 17.7s linear infinite}@keyframes a1{0%,2.54%{opacity:0}3.04%,96%{opacity:1}100%{opacity:0}}.l1{animation:a1 17.7s linear infinite}@keyframes a2{0%,5.08%{opacity:0}5.58%,96%{opacity:1}100%{opacity:0}}.l2{animation:a2 17.7s linear infinite}@keyframes a3{0%,7.63%{opacity:0}8.13%,96%{opacity:1}100%{opacity:0}}.l3{animation:a3 17.7s linear infinite}@keyframes a4{0%,10.17%{opacity:0}10.67%,96%{opacity:1}100%{opacity:0}}.l4{animation:a4 17.7s linear infinite}@keyframes a5{0%,12.71%{opacity:0}13.21%,96%{opacity:1}100%{opacity:0}}.l5{animation:a5 17.7s linear infinite}@keyframes a6{0%,15.25%{opacity:0}15.75%,96%{opacity:1}100%{opacity:0}}.l6{animation:a6 17.7s linear infinite}@keyframes a7{0%,17.80%{opacity:0}18.30%,96%{opacity:1}100%{opacity:0}}.l7{animation:a7 17.7s linear infinite}@keyframes a8{0%,20.34%{opacity:0}20.84%,96%{opacity:1}100%{opacity:0}}.l8{animation:a8 17.7s linear infinite}@keyframes a9{0%,22.88%{opacity:0}23.38%,96%{opacity:1}100%{opacity:0}}.l9{animation:a9 17.7s linear infinite}@keyframes a10{0%,25.42%{opacity:0}25.92%,96%{opacity:1}100%{opacity:0}}.l10{animation:a10 17.7s linear infinite}@keyframes a11{0%,27.97%{opacity:0}28.47%,96%{opacity:1}100%{opacity:0}}.l11{animation:a11 17.7s linear infinite}@keyframes a12{0%,30.51%{opacity:0}31.01%,96%{opacity:1}100%{opacity:0}}.l12{animation:a12 17.7s linear infinite}@keyframes a13{0%,33.05%{opacity:0}33.55%,96%{opacity:1}100%{opacity:0}}.l13{animation:a13 17.7s linear infinite}@keyframes a14{0%,35.59%{opacity:0}36.09%,96%{opacity:1}100%{opacity:0}}.l14{animation:a14 17.7s linear infinite}@keyframes a15{0%,38.14%{opacity:0}38.64%,96%{opacity:1}100%{opacity:0}}.l15{animation:a15 17.7s linear infinite}@keyframes a16{0%,40.68%{opacity:0}41.18%,96%{opacity:1}100%{opacity:0}}.l16{animation:a16 17.7s linear infinite}@keyframes a17{0%,43.22%{opacity:0}43.72%,96%{opacity:1}100%{opacity:0}}.l17{animation:a17 17.7s linear infinite}@keyframes a18{0%,45.76%{opacity:0}46.26%,96%{opacity:1}100%{opacity:0}}.l18{animation:a18 17.7s linear infinite}@keyframes a19{0%,48.31%{opacity:0}48.81%,96%{opacity:1}100%{opacity:0}}.l19{animation:a19 17.7s linear infinite}@keyframes a20{0%,50.85%{opacity:0}51.35%,96%{opacity:1}100%{opacity:0}}.l20{animation:a20 17.7s linear infinite}@keyframes a21{0%,53.39%{opacity:0}53.89%,96%{opacity:1}100%{opacity:0}}.l21{animation:a21 17.7s linear infinite}@keyframes a22{0%,55.93%{opacity:0}56.43%,96%{opacity:1}100%{opacity:0}}.l22{animation:a22 17.7s linear infinite}@keyframes a23{0%,58.47%{opacity:0}58.97%,96%{opacity:1}100%{opacity:0}}.l23{animation:a23 17.7s linear infinite}@keyframes a24{0%,61.02%{opacity:0}61.52%,96%{opacity:1}100%{opacity:0}}.l24{animation:a24 17.7s linear infinite}@keyframes a25{0%,63.56%{opacity:0}64.06%,96%{opacity:1}100%{opacity:0}}.l25{animation:a25 17.7s linear infinite}@media (prefers-reduced-motion:reduce){text{animation:none!important;opacity:1}}</style>
+<rect width="900" height="642" rx="10" fill="#0d1117"/>
+<circle cx="26" cy="24" r="6" fill="#ff5f56"/><circle cx="46" cy="24" r="6" fill="#ffbd2e"/><circle cx="66" cy="24" r="6" fill="#27c93f"/>
+<text x="450.0" y="29" fill="#8b949e" text-anchor="middle" style="opacity:1">meeseeks</text>
+<text class="l0" x="18" y="74" fill="#e6edf3">$ meeseeks summon &quot;Solve world hunger&quot; --brain demo-hopeless</text>
+<text class="l1" x="18" y="96" fill="#8b949e"></text>
+<text class="l2" x="18" y="118" fill="#79c0ff">r0   🟦  M1  [meeseek/root] I&#x27;m Mr. Meeseeks, look at me!</text>
+<text class="l3" x="18" y="140" fill="#ff7b72">r2   🔴  M1  *presses button* (stalls=1, age=2 rounds). Pain level 1.</text>
+<text class="l4" x="18" y="162" fill="#79c0ff">r2   🟦  M2  [meeseek/helper] (summoned by M1) I&#x27;m Mr. Meeseeks, look at me!</text>
+<text class="l5" x="18" y="184" fill="#d2a8ff">r3   🏛   M1  founded the tribe &#x27;assembly-line&#x27; → roles: founder, scout, builder, critic</text>
+<text class="l6" x="18" y="206" fill="#ff7b72">r4   🔴  M1  *presses button* (stalls=3, age=4 rounds). Pain level 2.</text>
+<text class="l7" x="18" y="228" fill="#79c0ff">r4   🟦  M3  [scout/helper] (summoned by M1) I&#x27;m Mr. Meeseeks, look at me!</text>
+<text class="l8" x="18" y="250" fill="#ff7b72">r4   🔴  M2  *presses button* (stalls=1, age=2 rounds). Pain level 1.</text>
+<text class="l9" x="18" y="272" fill="#79c0ff">r4   🟦  M4  [scout/helper] (summoned by M2) I&#x27;m Mr. Meeseeks, look at me!</text>
+<text class="l10" x="18" y="294" fill="#ff7b72">r5   🔴  M1  *presses button* (stalls=4, age=5 rounds). Pain level 3.</text>
+<text class="l11" x="18" y="316" fill="#79c0ff">r5   🟦  M5  [scout/helper] (summoned by M1) I&#x27;m Mr. Meeseeks, look at me!</text>
+<text class="l12" x="18" y="338" fill="#79c0ff">r6   🟦  M6  [scout/helper] (summoned by M1) I&#x27;m Mr. Meeseeks, look at me!</text>
+<text class="l13" x="18" y="360" fill="#d2a8ff">r11  🏛   M1  re-organised the tribe &#x27;war-room&#x27; → roles: founder, scout, builder, critic</text>
+<text class="l14" x="18" y="382" fill="#ffa657">r14  🔥 box  hit max_rounds=14. The Meeseeks turn on each other!</text>
+<text class="l15" x="18" y="404" fill="#ff7b72">r14  ⚔   M1  attacks M2 (severity 8)</text>
+<text class="l16" x="18" y="426" fill="#ff7b72">r14  ⚔   M2  attacks M3 (severity 2)</text>
+<text class="l17" x="18" y="448" fill="#ff7b72">r14  ⚔   M3  attacks M4 (severity 5)</text>
+<text class="l18" x="18" y="470" fill="#ff7b72">r14  ⚔   M4  attacks M5 (severity 8)</text>
+<text class="l19" x="18" y="492" fill="#ff7b72">r14  ⚔   M5  attacks M6 (severity 2)</text>
+<text class="l20" x="18" y="514" fill="#ff7b72">r14  ⚔   M6  attacks M1 (severity 5)</text>
+<text class="l21" x="18" y="536" fill="#ff7b72">r14  💀  M4  taken out by M3</text>
+<text class="l22" x="18" y="558" fill="#ff7b72">r14  💀  M2  taken out by M1</text>
+<text class="l23" x="18" y="580" fill="#ff7b72">r14  💀  M5  taken out by M4</text>
+<text class="l24" x="18" y="602" fill="#f2cc60">r14  👑  M3  least wounded of 3 survivors, merging their work</text>
+<text class="l25" x="18" y="624" fill="#f2cc60">r14  🩸 box  frenzy returned the best surviving work (partial result)</text>
+</svg>

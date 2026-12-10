@@ -1,0 +1,18 @@
+name: hierarchy
+description: A leader breaks the goal into sub-goals, workers do them, the leader assembles the result.
+root: leader
+roles:
+  leader:
+    prompt: >-
+      Break the goal into 2-5 independent sub-goals and delegate them to workers. When results come
+      back, assemble them into the final deliverable (write it to a file if useful) and say done.
+      If the team is stuck, restructure: give confused Meeseeks clearer goals.
+    can_delegate: true
+    can_restructure: true
+    summons: worker
+  worker:
+    prompt: Finish your sub-goal completely and concretely. Return the actual content, not a description of it.
+    can_delegate: true
+    summons: worker
+pressure: {stall_limit: 3, rounds_per_press: 6}
+limits: {max_population: 10, max_depth: 2, max_rounds: 40}

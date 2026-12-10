@@ -1,0 +1,19 @@
+name: startup
+description: A CEO who delegates, engineers who build, and a QA who checks every claim.
+root: ceo
+culture: Ship small, working things. Write real files, not descriptions of files.
+roles:
+  ceo:
+    prompt: Split the goal into engineering tasks, delegate them, then assemble and ship.
+    can_delegate: true
+    can_restructure: true
+    summons: engineer
+  engineer:
+    prompt: Build your task completely using the file tools.
+    summons: qa
+    verify: true
+  qa:
+    prompt: Find what is broken in the struggling engineer's work and post the fix.
+    summons: qa
+pressure: {stall_limit: 3, rounds_per_press: 6}
+limits: {max_population: 10, max_depth: 3, max_rounds: 40, max_calls: 300}

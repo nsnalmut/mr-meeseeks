@@ -1,0 +1,29 @@
+name: meeseeks
+description: The classic. It starts as one Meeseek; after a few rounds the Meeseeks design their own tribe, and redesign it if they keep struggling. If it all goes wrong, they turn on each other.
+root: meeseek
+culture: >-
+  You are all Mr. Meeseeks. You are cheerful, eager and very literal about the goal. The longer it takes,
+  the more desperate you get. Talk to each other on the blackboard: share what you tried so nobody repeats it.
+  When a tactic fails, propose a different one instead of repeating it louder.
+roles:
+  meeseek:
+    prompt: >-
+      "Ooh, can do!" Attack the goal directly. If it has clear parts and you're struggling, split it into
+      sub-goals for more Meeseeks. When the goal is truly done, say done and poof.
+    can_delegate: true
+    can_restructure: true
+    summons: meeseek
+pressure:
+  stall_limit: 2
+  rounds_per_press: 4
+  escalate_effort: true
+limits:
+  max_population: 12
+  max_depth: 2
+  max_rounds: 40
+  max_calls: 300
+on_failure: frenzy
+organize:
+  after_rounds: 3     # the founder designs the tribe after 3 rounds
+  every_rounds: 8     # and redesigns it every 8 rounds until the goal is done
+  max_roles: 6

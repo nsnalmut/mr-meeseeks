@@ -1,0 +1,13 @@
+name: swarm
+description: Flat crowd of equals sharing one blackboard. Pain summons more equals. No bosses.
+root: meeseek
+culture: >-
+  Nobody is in charge. Claim a piece of the work by writing a note saying what you are taking,
+  check the notes before starting so you never duplicate a teammate.
+roles:
+  meeseek:
+    prompt: Pick the most useful unclaimed piece of the goal and finish it. Say "done" when the WHOLE goal is complete.
+    summons: meeseek
+pressure: {stall_limit: 2, rounds_per_press: 3}
+limits: {max_population: 10, max_rounds: 30}
+on_failure: frenzy

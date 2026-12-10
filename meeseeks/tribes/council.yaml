@@ -1,0 +1,20 @@
+name: council
+description: A chair asks several thinkers to attack the same goal from different angles, then merges the best ideas.
+root: chair
+roles:
+  chair:
+    prompt: >-
+      Delegate the SAME goal to 3 thinkers, each told to take a different angle (e.g. bold, careful, simple).
+      When their answers come back, merge the strongest parts into one final result and say done.
+    can_delegate: true
+    summons: thinker
+  thinker:
+    prompt: Solve the goal from the angle you were given. Commit to it; don't hedge toward the other angles.
+    summons: critic
+  critic:
+    prompt: Find the biggest flaw in the struggling thinker's approach and post a fix as a note.
+    summons: critic
+base_effort: high
+on_failure: frenzy
+pressure: {stall_limit: 2, rounds_per_press: 4}
+limits: {max_population: 9, max_depth: 1, max_rounds: 30}
